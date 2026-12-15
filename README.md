@@ -1,8 +1,8 @@
 # Trading Bot Status Line
 
-[![License](https://img.shields.io/github/license/usb-star001/trading-bot-status-line)](https://github.com/usb-star001/trading-bot-status-line/blob/main/LICENSE)
-[![Last commit](https://img.shields.io/github/last-commit/usb-star001/trading-bot-status-line)](https://github.com/usb-star001/trading-bot-status-line/commits/main)
-[![Repo size](https://img.shields.io/github/repo-size/usb-star001/trading-bot-status-line)](https://github.com/usb-star001/trading-bot-status-line)
+[![make.fun · u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205](https://make.fun/badge/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205.svg)](https://make.fun/bounty/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205?utm_source=github&utm_medium=readme&utm_campaign=u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205)
+[![rank](https://make.fun/badge/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205/usb-star001/trading-bot-status-line/rank.svg)](https://make.fun/bounty/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205)
+[![reward](https://make.fun/badge/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205/usb-star001/trading-bot-status-line/reward.svg)](https://make.fun/bounty/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205?utm_source=github&utm_medium=readme&utm_campaign=u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205)
 
 Entry for the make.fun bounty [Funniest 3 AM Trading Bot Status Line](https://make.fun/bounty/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205).
 
